@@ -162,8 +162,8 @@ export default function GlobalFeed() {
     };
 
     if (loading) return (
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="lg:col-span-2 flex flex-col gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+            <div className="lg:col-span-2 flex flex-col gap-5 sm:gap-6">
                 <h2 className="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-4">Global Feed</h2>
                 {[1, 2].map(n => (
                     <div key={n} className="bg-white rounded-2xl h-72 border border-gray-100 shadow-sm animate-pulse"></div>
@@ -178,10 +178,10 @@ export default function GlobalFeed() {
     if (error) return <div className="text-red-500 bg-red-50 p-4 rounded-xl border border-red-100">{error}</div>;
 
     return (
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
 
             {/* LEFT SIDE: The Feed (Spans 2 out of 3 columns) */}
-            <div className="lg:col-span-2 flex flex-col gap-6">
+            <div className="lg:col-span-2 flex flex-col gap-5 sm:gap-6">
 
                 {/* Header */}
                 <div className="flex items-center justify-between border-b border-gray-100 pb-4">
@@ -213,10 +213,10 @@ export default function GlobalFeed() {
                             <div
                                 ref={isLast ? lastPostElementRef : null}
                                 key={post.id}
-                                className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-shadow flex flex-col"
+                                className="bg-white rounded-2xl shadow-[0_6px_24px_rgba(15,23,42,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_12px_32px_rgba(15,23,42,0.08)] transition-shadow duration-200 flex flex-col"
                             >
                                 {/* Post Header */}
-                                <div className="px-5 py-4 flex items-center justify-between border-b border-gray-50 bg-gray-50/50">
+                                <div className="px-4 sm:px-5 py-4 flex items-center justify-between gap-3 border-b border-gray-100 bg-slate-50/70">
                                     <div className="flex items-center gap-3">
                                         <img
                                             src={post.author?.profileImage ? `http://localhost:5000/${post.author.profileImage}` : '/default-avatar.png'}
@@ -260,8 +260,8 @@ export default function GlobalFeed() {
                                 )}
 
                                 {/* Post Footer / Actions */}
-                                <div className="px-5 py-3 flex items-center justify-between text-sm border-t border-gray-50">
-                                    <div className="flex items-center gap-2">
+                                <div className="px-4 sm:px-5 py-3 flex items-center justify-between gap-2 text-sm border-t border-gray-100">
+                                    <div className="flex flex-wrap items-center gap-2">
                                         <button
                                             onClick={() => handleLikeToggle(post.id)}
                                             className={`font-semibold transition flex items-center gap-2 px-4 py-1.5 rounded-full border ${post.isLiked

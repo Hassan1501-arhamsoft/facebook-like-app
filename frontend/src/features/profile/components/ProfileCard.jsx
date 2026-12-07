@@ -31,15 +31,15 @@ export default function ProfileCard({ setView, currentView }) {
   };
 
   return (
-    <div className="bg-white rounded-2xl shadow-sm border border-gray-100 flex flex-col relative overflow-hidden sticky top-8 pb-4">
+    <div className="bg-white rounded-2xl shadow-[0_8px_30px_rgba(15,23,42,0.06)] border border-slate-200/80 flex flex-col relative overflow-hidden sticky top-6 pb-4">
       
       {/* Decorative Cover Gradient */}
-      <div className="h-28 w-full bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 absolute top-0 left-0 z-0"></div>
+      <div className="h-28 w-full bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-600 absolute top-0 left-0 z-0"></div>
 
       {/* Profile Image Section */}
       <div className="relative z-10 flex flex-col items-center mt-12 px-6">
         <div className="relative mb-3 group">
-          <div className="w-58 h-58 rounded-full p-1 bg-white border-4 border-white shadow-md group-hover:border-blue-50 transition-colors">
+          <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border-4 border-white shadow-md group-hover:border-blue-50 transition-colors">
             <img
               src={user?.profileImage ? `http://localhost:5000/${user.profileImage}` : '/default-avatar.png'}
               alt="Profile"
@@ -61,7 +61,7 @@ export default function ProfileCard({ setView, currentView }) {
         </div>
 
         {/* User Info */}
-        <h2 className="text-xl font-bold text-gray-900 w-full text-center truncate">{user?.name}</h2>
+        <h2 className="text-xl font-bold tracking-tight text-gray-900 w-full text-center truncate">{user?.name}</h2>
         <p className="text-sm text-gray-500 w-full text-center truncate">{user?.email}</p>
         <span className="mt-2 bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1 rounded-full border border-blue-100">
           Full Stack Developer
@@ -74,7 +74,7 @@ export default function ProfileCard({ setView, currentView }) {
         {/* Primary Action */}
         <button 
           onClick={() => setView('create-post')}
-          className={`w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-bold transition-all mb-4 ${
+          className={`w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-bold transition-all duration-200 mb-4 ${
             currentView === 'create-post' 
               ? 'bg-blue-800 text-white shadow-md' 
               : 'bg-blue-600 text-white hover:bg-blue-700 hover:shadow-lg hover:-translate-y-0.5'
@@ -89,7 +89,7 @@ export default function ProfileCard({ setView, currentView }) {
         
         <button 
           onClick={() => setView('feed')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'feed' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -99,7 +99,7 @@ export default function ProfileCard({ setView, currentView }) {
         
         <button 
           onClick={() => setView('friends-feed')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'friends-feed' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -112,7 +112,7 @@ export default function ProfileCard({ setView, currentView }) {
 
         <button 
           onClick={() => setView('my-posts')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'my-posts' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -123,7 +123,7 @@ export default function ProfileCard({ setView, currentView }) {
         {/* NEW: Saved Posts Button */}
         <button 
           onClick={() => setView('saved-posts')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'saved-posts' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -133,7 +133,7 @@ export default function ProfileCard({ setView, currentView }) {
 
         <button 
           onClick={() => setView('MyNetwork')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'MyNetwork' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -143,7 +143,7 @@ export default function ProfileCard({ setView, currentView }) {
         
         <button 
           onClick={() => setView('requests')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'requests' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >
@@ -153,7 +153,7 @@ export default function ProfileCard({ setView, currentView }) {
 
         <button 
           onClick={() => setView('notifications')}
-          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-lg font-medium transition-all ${
+          className={`w-full flex items-center gap-3 py-2.5 px-3 rounded-xl font-medium transition-all duration-200 ${
             currentView === 'notifications' ? 'bg-blue-50 text-blue-700' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
           }`}
         >

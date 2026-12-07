@@ -53,7 +53,7 @@ export default function AdminDashboard() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 flex">
+    <div className="min-h-screen bg-slate-50 flex">
       
       {/* Sidebar */}
       <aside className="w-64 bg-white border-r border-gray-200 flex flex-col hidden md:flex fixed h-full z-10">
@@ -93,9 +93,9 @@ export default function AdminDashboard() {
       </aside>
 
       {/* Main Content Area */}
-      <main className="flex-1 md:ml-64 p-8">
-        <header className="mb-8">
-          <h2 className="text-3xl font-bold text-gray-900">
+      <main className="flex-1 md:ml-64 p-4 sm:p-6 lg:p-8">
+        <header className="mb-6 sm:mb-8">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
             {activeTab === "reports" ? "Community Reports" : "User Database"}
           </h2>
           <p className="text-gray-500 mt-1">
@@ -108,7 +108,7 @@ export default function AdminDashboard() {
             <div className="animate-spin h-8 w-8 text-indigo-600 border-4 border-indigo-200 border-t-indigo-600 rounded-full"></div>
           </div>
         ) : (
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+          <div className="bg-white rounded-2xl shadow-[0_8px_30px_rgba(15,23,42,0.05)] border border-slate-200/80 overflow-hidden">
             <div className="overflow-x-auto">
               
               {/* REPORTS TABLE */}

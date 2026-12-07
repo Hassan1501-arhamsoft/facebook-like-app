@@ -108,7 +108,7 @@ export default function DashboardPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50/50 pt-8 pb-12 px-4 sm:px-6 lg:px-8 relative selection:bg-blue-100 selection:text-blue-900">
+    <div className="min-h-screen bg-slate-50 pt-6 pb-10 px-3 sm:pt-8 sm:pb-12 sm:px-6 lg:px-8 relative selection:bg-blue-100 selection:text-blue-900">
 
       {/* Premium Glassmorphism Toast Notification */}
       {liveAlert && (
@@ -133,9 +133,9 @@ export default function DashboardPage() {
       )}
 
       <div className="max-w-[1400px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
             {/* left */}
-          <div className="lg:col-span-3 sticky top-8 h-fit z-10">
+          <div className="lg:col-span-3 sticky top-6 h-fit z-10">
             <ProfileCard setView={setView} currentView={view} />
           </div>
 

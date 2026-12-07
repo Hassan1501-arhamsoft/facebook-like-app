@@ -49,7 +49,7 @@ export default function CreatePostForm({ onPostCreated }) {
     };
 
     return (
-        <form onSubmit={handleSubmit} className="bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-gray-100 mb-8 transition-all hover:shadow-md">
+        <form onSubmit={handleSubmit} className="bg-white p-4 sm:p-6 rounded-2xl shadow-[0_6px_24px_rgba(15,23,42,0.04)] border border-slate-200/80 mb-6 sm:mb-8 transition-all duration-200 hover:shadow-[0_12px_32px_rgba(15,23,42,0.08)]">
             
             {/* Header */}
             <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
@@ -90,7 +90,7 @@ export default function CreatePostForm({ onPostCreated }) {
             )}
 
             {/* Actions Footer */}
-            <div className="flex items-center justify-between mt-4 pt-4 border-t border-gray-50">
+            <div className="flex flex-wrap items-center justify-between gap-3 mt-4 pt-4 border-t border-gray-100">
                 
                 {/* Hidden File Input & Custom Trigger Button */}
                 <input
@@ -105,7 +105,7 @@ export default function CreatePostForm({ onPostCreated }) {
                 <button
                     type="button"
                     onClick={() => fileInputRef.current.click()}
-                    className={`flex items-center gap-2 font-semibold px-4 py-2 rounded-xl transition-colors ${
+                    className={`flex items-center gap-2 font-semibold px-3 sm:px-4 py-2 rounded-xl transition-colors duration-200 ${
                         file 
                             ? 'bg-green-50 text-green-700 border border-green-200' 
                             : 'bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-100'
@@ -121,7 +121,7 @@ export default function CreatePostForm({ onPostCreated }) {
                 <button
                     type="submit"
                     disabled={isSubmitting || !file}
-                    className="flex items-center gap-2 bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all disabled:opacity-50 disabled:hover:translate-y-0 disabled:shadow-none disabled:cursor-not-allowed"
+                    className="flex items-center gap-2 bg-blue-600 text-white px-5 sm:px-6 py-2.5 rounded-full font-bold shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 disabled:opacity-50 disabled:hover:translate-y-0 disabled:shadow-none disabled:cursor-not-allowed"
                 >
                     {isSubmitting ? (
                         <>
